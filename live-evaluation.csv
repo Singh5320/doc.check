@@ -1,0 +1,34 @@
+Claim ID,Page,Statement,Status,Explanation,Correction,Evidence summaries,Source URLs,Checked at UTC,Model
+C001,1,NASA was established in 1958.,Verified,"Multiple official and reliable sources, including NASA, the Eisenhower Presidential Library, and historical records, confirm that the National Aeronautics and Space Act of 1958, which established NASA, was signed by President Dwight D. Eisenhower on July 29, 1958. NASA subsequently began its official operations on October 1, 1958.",,"NASA was created on July 29, 1958, through the National Aeronautics and Space Act signed by President Eisenhower, and officially began operations on October 1, 1958.
+Congress passed legislation establishing NASA on July 29, 1958, which was signed by President Eisenhower.
+President Eisenhower signed the National Aeronautics and Space Act of 1958 into law on July 29, 1958, creating NASA, which opened for business on October 1, 1958.
+President Eisenhower signed the National Aeronautics and Space Act on July 29, 1958, and NASA began operations after the dissolution of the NACA on October 1, 1958.
+President Eisenhower signed the National Aeronautics and Space Act, establishing NASA, on July 29, 1958.
+The National Aeronautics and Space Act of 1958 was signed into law on July 29, 1958, creating NASA, with operations effectively transferred from the NACA on October 1, 1958.","https://cosmo.org/when-did-nasa-start
+https://www.history.com/this-day-in-history/july-29/nasa-created
+https://www.nasa.gov/history/65-years-ago-the-national-aeronautics-and-space-act-of-1958-creates-nasa
+https://www.eisenhowerlibrary.gov/research/online-documents/early-history-and-development-national-aeronautics-and-space
+https://eisenhowerfoundation.net/primary-source-library/statement-president
+https://en.wikipedia.org/wiki/National_Aeronautics_and_Space_Act",2026-11-27T18:36:22+00:00,gemini-3.1-flash-lite
+C002,1,The Eiffel Tower opened to the public in 1989.,False,"The Eiffel Tower was inaugurated and opened to the public in 1889 as part of the Paris Universal Exhibition, not 1989.",The Eiffel Tower was completed and opened to the public in 1889.,"The Eiffel Tower was completed on March 31, 1889, and opened to the public on May 15, 1889.
+The Eiffel Tower was dedicated on March 31, 1889, and opened to the public in early May 1889 for the Paris International Exposition.
+The Eiffel Tower opened to the public on May 15, 1889, the same day as the World's Fair.","https://en.wikipedia.org/wiki/Eiffel_Tower
+https://www.history.com/this-day-in-history/march-31/eiffel-tower-opens
+https://www.toureiffel.paris/en/news/history-and-culture/15-essential-things-know-about-eiffel-tower",2026-11-27T18:36:32+00:00,gemini-3.1-flash-lite
+C003,1,Berlin is the capital of France.,False,"The capital of France is Paris, not Berlin. Berlin is the capital of Germany.",Paris is the capital of France.,"The official capital of France is Paris.
+Paris is the capital and largest city of France.
+Berlin is the capital of Germany, while Paris is the capital of France.
+Berlin is the capital and largest city of Germany.","https://www.ncesc.com/geographic-faq/how-many-capital-cities-does-france-have
+https://en.wikipedia.org/wiki/Paris
+https://www.vedantu.com/question-answer/what-is-the-capital-of-france-a-berlin-b-madrid-693002ab78417d2be4b72cf6
+https://en.wikipedia.org/wiki/Berlin",2026-11-27T18:36:42+00:00,gemini-3.1-flash-lite
+C004,1,One byte contains 10 bits.,False,"A byte is widely defined as a unit of digital information consisting of 8 bits, not 10 bits.","A byte contains 8 bits, not 10.","The byte is a unit of digital information that most commonly consists of 8 bits.
+A byte is defined as a unit of digital information consisting of 8 bits.
+A byte is defined as a collection of 8 bits.
+In most computer systems, a byte is a unit of data that is 8 binary digits (bits) long.
+A byte is explicitly defined as a group of 8 bits.","https://en.wikipedia.org/wiki/Byte
+https://www.lenovo.com/us/en/glossary/what-is-a-byte
+https://www.freecodecamp.org/news/byte-definition
+https://www.techtarget.com/news/byte/860354
+https://www.w3schools.com/programming/prog_bits_and_bytes.php",2026-11-27T18:36:50+00:00,gemini-3.1-flash-lite
+C005,1,Zorblax Analytics reported 99 billion users in 2025.,Insufficient evidence,"There is no evidence in the provided sources to suggest that 'Zorblax Analytics' exists or that it reported any number of users. The term 'Zorblax' appears in a review of a desk gadget, but not as an analytics entity.",,"This source describes a 'Zorblax' as a small desk gadget that sorts paperclips, not as an analytics company.",https://telegra.ph/Zorblax-Desk-Gadget-Review-11-25,2026-11-27T18:36:58+00:00,gemini-3.1-flash-lite

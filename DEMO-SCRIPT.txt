@@ -1,0 +1,22 @@
+ProofCheck — 30-second demonstration
+
+Use the public fact-check sample. Hide the API-key sidebar before recording.
+Show actual completed results; label any shortened wait as "processing time cut".
+
+0–5 seconds: Show the PDF upload area and load the public test PDF.
+Say: "ProofCheck helps readers check factual statements in PDFs."
+
+5–10 seconds: Show extracted text and Find claims.
+Say: "It extracts text, keeps page numbers, and suggests claims to review."
+
+10–16 seconds: Show selected statements and the Verify control.
+Say: "Select a claim to search the live web using Gemini and Tavily."
+
+16–25 seconds: Show a real verdict, supported correction and evidence links.
+Say: "Each result includes an explanation and source links. Missing evidence is kept separate from false information."
+
+25–30 seconds: Show Download verification report.
+Say: "Download the report, then open the sources to review the evidence yourself."
+
+The final recording must show the deployed app URL once deployment is complete.
+Do not show API keys, personal documents, account dashboards, or sign-in screens.

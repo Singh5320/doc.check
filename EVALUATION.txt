@@ -1,0 +1,70 @@
+ProofCheck evaluation record
+Updated: November 28, 2026 (Asia/Calcutta)
+
+LATEST COMPLETE LIVE RUN — NOVEMBER 28, 2026, AROUND 00:06 IST
+The downloadable application report is preserved as live-evaluation.csv.
+All five requests completed with actual Gemini + Tavily responses:
+C001 NASA founded in 1958: Verified; NASA and Eisenhower Library sources.
+C002 Eiffel Tower opened in 1989: False; correction gives 1889; includes the
+official Eiffel Tower website. The earlier comparability rejection is resolved.
+C003 Berlin is the capital of France: False; correction gives Paris.
+C004 One byte contains 10 bits: False; correction gives 8 bits.
+C005 Invented Zorblax Analytics claim: Insufficient evidence.
+
+Known limitation: C002 and C004 were labelled False instead of the more precise
+Inaccurate category defined by this app. Their corrections are substantively right,
+but category consistency still needs improvement. Sources are mixed in quality;
+the France and byte results rely heavily on secondary sources. No general accuracy
+percentage is claimed from these five samples.
+
+The earlier observations below explain the issue and the fix that was retested.
+
+AUTOMATED CHECKS
+40 tests passed on November 27 after the date-comparability prompt fix.
+These tests use simulated API responses; they do not measure model accuracy.
+
+OBSERVED LIVE CHECKS — GEMINI + TAVILY, NOVEMBER 27
+
+1. NASA was established in 1958.
+Observed: Verified, with NASA and Eisenhower Presidential Library links.
+Result: The live search, judgement, citation and display workflow succeeded.
+
+2. The Eiffel Tower opened to the public in 1989.
+Observed before fix: Insufficient evidence, despite retrieved sources reporting 1889.
+Issue: The judgement model interpreted a different date as an incompatible period.
+Change: Clarified that evidence about the same historical event remains comparable
+when it establishes that the claimed date is wrong. Such evidence can support
+Inaccurate with a corrected sentence. This does not weaken the evidence checks.
+The first retest failed with HTTP 503. The complete November 28 run subsequently
+returned a definitive verdict with the supported 1889 correction; see above.
+
+3. Berlin is the capital of France.
+Observed: False; supported correction displayed as "Paris is the capital of France."
+Limitation: Retrieved evidence relied on educational answer sites.
+Change: Search planning now specifically requests an official/original source query
+and asks to avoid quiz/homework sites. The November 28 retest still included an
+educational answer site. This improves targeting but does not guarantee source quality.
+
+4. One byte contains 10 bits.
+Initially a provider request failed; the app kept the claim Not checked and stopped
+the batch. The November 28 run returned False and a correction to 8 bits, supported
+by the retrieved sources. See the category-consistency limitation above.
+
+5. Zorblax Analytics reported 99 billion users in 2025.
+This company/claim was invented for this test PDF.
+The November 28 run returned Insufficient evidence, as intended when relevant
+support is absent. The unrelated desk-gadget result was explicitly distinguished
+from the claimed analytics company.
+
+FAILURE BEHAVIOUR
+Network/provider failures did not become false verdicts. No automatic retries or
+paid fallback occurred. Manual retries can consume provider allowances.
+
+REMAINING ACCEPTANCE CHECKS
+- Improve and retest Inaccurate versus False category consistency.
+- Add historical/current and ambiguous-entity examples; inspect source support.
+- Test a real upload and verification on the deployed public app.
+- Check the public URL in a signed-out browser.
+- Record the final 30-second demo with the deployed URL and actual results.
+
+These observations are a small functional evaluation, not an accuracy benchmark.
