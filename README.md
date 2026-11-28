@@ -127,9 +127,3 @@ python -m unittest discover -s tests -v
 
 The test suite covers PDF extraction, claim detection, UI controls, provider routing, both-key requirements, bounded free-tier search requests, evidence validation, source URL filtering, missing credentials, provider failures, timeouts, report export, and session reuse. Tests mock API responses and do not contact services. Clicking live verification in the app DOES contact the selected providers and uses their account allowances.
 
-## Implementation references
-
-- https://developers.openai.com/api/docs/quickstart
-- https://developers.openai.com/api/docs/guides/tools-web-search
-- https://developers.openai.com/api/docs/guides/structured-outputs
-- https://developers.openai.com/api/docs/models/gpt-6.1-terra
